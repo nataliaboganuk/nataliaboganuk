@@ -7,5 +7,5 @@
 - 💬 Ask me about SIMS Database, AI, ML or Microsoft Azure
 - 📫 How to reach me: LinkedIn https://www.linkedin.com/in/natalia-bogan-536b6a12/
 - 😄 Pronouns: She/Her
-- ⚡ Fun fact: When I am not geeking out on AI and ML - I like to bake Sourdough Bread and Panatone - and I love to grow Herbs
+- ⚡ Fun fact: When I am not geeking out on AI and ML - I like to bake Sourdough Bread and Panettone - and I love to grow Herbs
 
